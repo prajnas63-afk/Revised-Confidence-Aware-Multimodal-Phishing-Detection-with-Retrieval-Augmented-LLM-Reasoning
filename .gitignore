@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.pkl
+*.joblib
+data/*
+!data/README.md
+results/new/
+outputs/
+private_artifacts/
+*.zip
