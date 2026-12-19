@@ -1,8 +1,8 @@
 # Confidence-Aware Multimodal Phishing Detection with Retrieval-Augmented LLM Reasoning
 
-Merged reproducibility companion to manuscript Version 2(7) and the Reviewer 4 revision. This repository contains the original project modules, portable reviewer experiment scripts, the 42-feature schema, exact zero-based ordered split manifests, archived predictions, and rerun outputs. The controlled Table 7 retrieval rerun and six-case replay reproduced the archived scores and verdicts; permutation importance was recomputed for the identified RF and held-out split.
+Reproducibility companion to the manuscript. This repository contains the original project modules, portable experimental scripts, the 42-feature schema, exact zero-based ordered split manifests, archived predictions, and rerun outputs. The controlled Table 7 retrieval rerun and six-case replay reproduced the archived scores and verdicts; permutation importance was recomputed for the identified RF and held-out split.
 
-See [REPRODUCIBILITY_REVIEWER4.md](REPRODUCIBILITY_REVIEWER4.md) for experiment-by-experiment mapping, results, formulas, configuration differences and limitations. Table/figure numbers in that document refer to Version 2(7), before subsequent renumbering.
+See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for experiment-by-experiment mapping, results, formulas, configuration differences and limitations. Table and figure numbers follow the final manuscript.
 
 ## Repository layout
 
@@ -11,7 +11,7 @@ See [REPRODUCIBILITY_REVIEWER4.md](REPRODUCIBILITY_REVIEWER4.md) for experiment-
     data/README.md               Restricted dataset instructions
     results/archived/            Historical experimental outputs
     results/verified_rerun/       Earlier CV, held-out and calibration reruns
-    results/reviewer4/            Ordered split files and Reviewer 4 rerun evidence
+    results/reviewer4/            Ordered split files and verified experimental evidence
     results/new/                 Generated on execution; never replaces archived evidence
     feature_schema.csv           Ordered 42-feature definitions
     CHECKSUMS.sha256              Integrity manifest for this release (excludes itself)
@@ -85,10 +85,10 @@ The controlled retrieval experiment uses a frozen training-only TF-IDF index (86
 - The classifier uses 42 features: 17 URL, 15 text, 10 image. Retrieval is a subsequent scoring component.
 - The observed routing condition concerns the fused score, not standalone RF confidence. The six-case run used zero external LLM invocations.
 - The historical implementation applies 60/40 fusion only when the classifier probability is strictly positive.
-- The original SHAP/LIME extended-feature model and partition, and the exact historical 20-message demonstration records/model association, were not established. Do not claim these experiments are reproduced. The recomputed permutation-importance evidence is included.
-- The prior environment versions are not fully established; the pinned requirements are the packaging-time versions. The later audit used matching core numerical versions but a different Pillow version and local non-networking import shims for missing tqdm/requests. See the addendum for the audit scope.
+- The original SHAP/LIME extended-feature model and partition, and the exact historical 20-message demonstration records/model association, were not established. These analyses are not reported as results in the final manuscript. The recomputed permutation-importance evidence is included.
+- The prior environment versions are not fully established; the pinned requirements are the packaging-time versions. The later audit used matching core numerical versions but a different Pillow version and local non-networking import shims for missing tqdm/requests. See REPRODUCIBILITY.md for the audit scope.
 - No license is assigned without author/coauthor authorization. Raw emails, live phishing URLs, screenshots, original datasets, private pickles and credentials must not be publicly uploaded without the applicable permissions. Review public outputs before publishing.
 
 ## 5. Release revision
 
-This ZIP is a source snapshot, not a Git commit. After uploading the extracted public contents (including all folders), cite the actual GitHub commit SHA in the manuscript and response letter. For a local Git clone, run git rev-parse HEAD. Verify anonymous access to the final public revision before submission.
+The manuscript identifies the exact source revision by its full Git commit SHA. In a local Git clone, run git rev-parse HEAD to verify the checked-out revision. Restricted inputs must be obtained separately through authorized access. Historical filenames are retained for traceability.
