@@ -10,5 +10,7 @@ data/*
 !data/README.md
 results/new/
 outputs/
+
+# Restricted reproduction inputs (not for public distribution)
 private_artifacts/
 *.zip
