@@ -67,8 +67,8 @@ Run the experiments from the repository root:
 
     python experiments/export_reviewer_splits.py
     python experiments/run_cv.py
-    python experiments/run_reviewer2.py
-    python experiments/run_comment3_calibration.py
+    python experiments/run_group_evaluation.py
+    python experiments/run_threshold_calibration.py
     python experiments/run_retrieval.py
     python experiments/run_permutation.py
 

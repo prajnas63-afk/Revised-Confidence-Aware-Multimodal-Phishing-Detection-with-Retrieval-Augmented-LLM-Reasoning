@@ -11,8 +11,8 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 python experiments/export_reviewer_splits.py
 python experiments/run_cv.py
-python experiments/run_reviewer2.py
-python experiments/run_comment3_calibration.py
+python experiments/run_group_evaluation.py
+python experiments/run_threshold_calibration.py
 python experiments/run_retrieval.py
 python experiments/verify_archived.py
 python experiments/run_permutation.py
@@ -24,11 +24,13 @@ The replay command verifies the SHA-256 of both trusted pickles before deseriali
 | Result | Command | Ordered partition evidence under results/reviewer4/ | Outputs |
 |---|---|---|---|
 | Table 3, Table 5, Figure 6 | run_cv.py | random_ordered_split.csv, cv_ordered_folds.csv | results/new/cv_summary.csv, cv_folds.csv, heldout.csv, heldout_scores.csv; archived verification in results/verified_rerun/ |
-| Table 4 group CV, Table 6 random/group comparison | run_reviewer2.py | random_ordered_split.csv, group_two_part_split.csv, group_ordered_folds.csv | results/new/reviewer1_comment2_results.json; historical results/archived/reviewer1_comment2_comparison.csv |
-| Offline RF threshold calibration | run_comment3_calibration.py | group_three_part_split.csv | results/new/reviewer1_comment3_metrics.csv, reviewer1_comment3_results.json, rf_calibration_scores.csv, rf_test_scores.csv |
+| Table 4 group CV, Table 6 random/group comparison | run_group_evaluation.py | random_ordered_split.csv, group_two_part_split.csv, group_ordered_folds.csv | results/new/group_evaluation_results.json; reference: results/archived/reviewer1_comment2_results.json and reviewer1_comment2_comparison.csv |
+| Offline RF threshold calibration | run_threshold_calibration.py | group_three_part_split.csv | results/new/threshold_calibration_metrics.csv, threshold_calibration_results.json, rf_calibration_scores.csv, rf_test_scores.csv; reference: results/verified_rerun/reviewer1_comment3_metrics.csv, reviewer1_comment3_results.json, rf_calibration_scores.csv, rf_test_scores.csv |
 | Table 7 common-threshold retrieval | run_retrieval.py | group_three_part_split.csv, retrieval_index_rows.csv | results/new/shared_threshold.csv, calibration_scores.csv, test_scores.csv; fresh copies and log in results/reviewer4/ |
 | Table 8 / Figures 7–8 | run_permutation.py | random_ordered_split.csv | results/new/reviewer4/permutation_accuracy.csv (reference: results/reviewer4/permutation_accuracy.csv) |
 | Tables 9 and 11, Figure 9 (six cases) | replay_demo.py | six named illustrative inputs from main.py; not a test split | results/new/reviewer4/demo_replayed.csv (reference: results/reviewer4/demo_replayed.csv) |
+
+The group-aware and offline threshold calibration scripts use descriptive filenames for commands and newly generated outputs. Their numerical procedures are unchanged; the historical reference files retain their original filenames.
 
 The legacy 20-message demonstration is excluded from the final manuscript because the exact original record IDs and model/index association were not established. The historical step_agent_eval procedure selects the first 10 records of each class in the supplied dataframe and shuffles them with seed 42; it is not an independent external evaluation.
 
