@@ -1,0 +1,7 @@
+case,url_score,text_score,image_score,rag_score,model_probability,final_score,verdict,llm_invoked
+PayPal Credential Phishing,0.53,0.689821,0.0,1.0,0.92,0.707568,PHISHING,False
+Microsoft 365 Phishing,0.93,0.222963,0.0,1.0,0.92,0.695533,PHISHING,False
+Legitimate GitHub Notification,0.0,0.002899,0.0,0.1,0.14,0.068522,LEGITIMATE,False
+FedEx Package Scam,0.33,0.273889,0.0,1.0,0.98,0.6207,PHISHING,False
+Amazon Order Phishing,0.53,0.461754,0.0,0.302307,1.0,0.614793,SUSPICIOUS,False
+Legitimate LinkedIn Notification,0.0,0.008088,0.0,0.1,0.02,0.021456,LEGITIMATE,False

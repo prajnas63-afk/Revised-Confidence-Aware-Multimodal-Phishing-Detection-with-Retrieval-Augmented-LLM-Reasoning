@@ -1,0 +1,11 @@
+{
+  "source": "original main.py step_demo inputs",
+  "classifier": "archived outputs/model_best.pkl",
+  "retriever": "archived outputs/rag_tfidf.pkl",
+  "retriever_entries": 26,
+  "retriever_top_k": 5,
+  "llm": "disabled",
+  "phishing_threshold": 0.62,
+  "suspicious_threshold": 0.38,
+  "caution": "archived retrieval index is not proven training-only and must not be used as leakage-controlled test evidence"
+}

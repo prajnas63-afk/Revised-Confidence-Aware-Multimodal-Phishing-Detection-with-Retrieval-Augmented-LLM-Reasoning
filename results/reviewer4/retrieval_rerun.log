@@ -1,0 +1,129 @@
+imports done
+model done
+index done
+calibration scored
+frozen shared threshold 0.19
+{
+  "description": "NEW leakage-controlled classifier+heuristics+TF-IDF RAG score ablation; no external LLM, no image content, no 24 curated entries; NOT full manuscript RAG/LLM ablation",
+  "dataset_size": 1369,
+  "train": 863,
+  "calibration": 253,
+  "test": 253,
+  "groups": 810,
+  "train_test_group_overlap": 0,
+  "train_cal_group_overlap": 0,
+  "index_records": 862,
+  "index_exclusions": {
+    "empty": 1,
+    "exact_evaluation_overlap": 0,
+    "group_overlap": 0,
+    "duplicate_within_index": 0
+  },
+  "index_exact_overlap_with_evaluation": 0,
+  "retrieval_backend": "TF-IDF cosine, 1-2grams, max_features=5000",
+  "top_k": 5,
+  "threshold": 0.62,
+  "with_rag": {
+    "accuracy": 0.2490118577075099,
+    "precision": 1.0,
+    "recall": 0.005235602094240838,
+    "f1": 0.010416666666666666,
+    "roc_auc": 0.996622192197264,
+    "false_positive": 0,
+    "false_negative": 190,
+    "confusion_matrix": [
+      [
+        62,
+        0
+      ],
+      [
+        190,
+        1
+      ]
+    ],
+    "predicted_phishing": 1
+  },
+  "without_rag": {
+    "accuracy": 0.2450592885375494,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.9934977199797331,
+    "false_positive": 0,
+    "false_negative": 191,
+    "confusion_matrix": [
+      [
+        62,
+        0
+      ],
+      [
+        191,
+        0
+      ]
+    ],
+    "predicted_phishing": 0
+  },
+  "elapsed_seconds": 32.042306423187256,
+  "class_counts": {
+    "train": [
+      185,
+      678
+    ],
+    "cal": [
+      62,
+      191
+    ],
+    "test": [
+      62,
+      191
+    ]
+  },
+  "calibration_only_comparison": {
+    "with_rag": {
+      "selected_threshold": 0.2,
+      "calibration_f1": 0.9870801033591732,
+      "accuracy": 0.9881422924901185,
+      "precision": 0.9895833333333334,
+      "recall": 0.9947643979057592,
+      "f1": 0.9921671018276762,
+      "roc_auc": 0.996622192197264,
+      "false_positive": 2,
+      "false_negative": 1,
+      "confusion_matrix": [
+        [
+          60,
+          2
+        ],
+        [
+          1,
+          190
+        ]
+      ],
+      "predicted_phishing": 192
+    },
+    "without_rag": {
+      "selected_threshold": 0.15,
+      "calibration_f1": 0.9818181818181818,
+      "accuracy": 0.9802371541501976,
+      "precision": 0.9894736842105263,
+      "recall": 0.9842931937172775,
+      "f1": 0.9868766404199475,
+      "roc_auc": 0.9934977199797331,
+      "false_positive": 2,
+      "false_negative": 3,
+      "confusion_matrix": [
+        [
+          60,
+          2
+        ],
+        [
+          3,
+          188
+        ]
+      ],
+      "predicted_phishing": 190
+    },
+    "note": "Thresholds separately selected on calibration set for each arm, then frozen on identical test records; test labels never used for selection."
+  }
+}
+SHARED [{'configuration': 'with_retrieval', 'threshold': 0.19, 'accuracy': 0.9881422924901185, 'precision': 0.9895833333333334, 'recall': 0.9947643979057592, 'f1': 0.9921671018276762, 'roc_auc': 0.996622192197264, 'false_positive': 2, 'false_negative': 1, 'confusion_matrix': [[60, 2], [1, 190]], 'predicted_phishing': 192}, {'configuration': 'without_retrieval', 'threshold': 0.19, 'accuracy': 0.9762845849802372, 'precision': 1.0, 'recall': 0.9685863874345549, 'f1': 0.9840425531914894, 'roc_auc': 0.9934977199797331, 'false_positive': 0, 'false_negative': 6, 'confusion_matrix': [[62, 0], [6, 185]], 'predicted_phishing': 185}]

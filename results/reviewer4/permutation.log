@@ -1,0 +1,17 @@
+accuracy 0.9708029197080292 f1 0.981042654028436 nonzero images 0
+accuracy  column                             feature modality  importance       sd
+     30                 Avg sentence length     Text    0.056204 0.012016
+     23 Exclamation mark count (normalized)     Text    0.035401 0.007664
+     29             Word count (normalized)     Text    0.018613 0.007559
+     22                     Uppercase ratio     Text    0.010219 0.005364
+     25                          Link count     Text    0.007299 0.000000
+     19                   Brand match score     Text    0.005109 0.003345
+     12                      Trusted domain      URL    0.003650 0.000000
+     24                           Has links     Text    0.002920 0.001460
+     11                         URL entropy      URL   -0.001460 0.001788
+     10                   Phishing keywords      URL   -0.000730 0.001460
+modality
+Image    0.000000
+Text     0.953964
+URL      0.046036
+Name: importance, dtype: float64

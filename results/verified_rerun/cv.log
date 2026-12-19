@@ -1,0 +1,13 @@
+features (1369, 42) nonzero visual 0
+RandomForest {'model': 'RandomForest', 'fold': 5, 'accuracy': 0.9497716894977168, 'precision': 0.9817073170731707, 'recall': 0.9526627218934911, 'f1': 0.9669669669669669}
+GradientBoosting {'model': 'GradientBoosting', 'fold': 5, 'accuracy': 0.9634703196347032, 'precision': 0.9938650306748467, 'recall': 0.9585798816568047, 'f1': 0.9759036144578314}
+SVM {'model': 'SVM', 'fold': 5, 'accuracy': 0.9452054794520548, 'precision': 0.9757575757575757, 'recall': 0.9526627218934911, 'f1': 0.9640718562874252}
+MLP {'model': 'MLP', 'fold': 5, 'accuracy': 0.9497716894977168, 'precision': 0.9817073170731707, 'recall': 0.9526627218934911, 'f1': 0.9669669669669669}
+LogisticRegression {'model': 'LogisticRegression', 'fold': 5, 'accuracy': 0.9315068493150684, 'precision': 0.98125, 'recall': 0.9289940828402367, 'f1': 0.9544072948328267}
+                    accuracy  precision    recall        f1        sd  upper_bound
+model                                                                             
+GradientBoosting    0.967123   0.981186  0.976415  0.978703  0.003028     0.978795
+LogisticRegression  0.945205   0.988819  0.939868  0.963706  0.006988     0.963722
+MLP                 0.950685   0.977260  0.958754  0.967815  0.014028     0.967919
+RandomForest        0.960731   0.984439  0.964629  0.974355  0.006294     0.974434
+SVM                 0.958904   0.979639  0.966996  0.973251  0.011491     0.973277

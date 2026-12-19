@@ -1,0 +1,15 @@
+model_best.pkl d4de5e6199360b50860b5731d9f3b77db013f0f1126d4cd3940df0aec1a93d7b
+rag_tfidf.pkl 3862d183ef8810033916fdb7df2789650e6d6a0fae6d11438e990444d49b830e
+Pipeline(steps=[('s', StandardScaler()),
+                ('c',
+                 RandomForestClassifier(class_weight='balanced',
+                                        n_estimators=50, random_state=42))])
+  [RAG] Loaded TF-IDF index: (26, 640)
+index 26
+                            case  url_score  text_score  image_score  rag_score  model_probability  final_score    verdict  llm_invoked  routing_eligible
+      PayPal Credential Phishing       0.53    0.689821          0.0   1.000000               0.92     0.707568   PHISHING        False              True
+          Microsoft 365 Phishing       0.93    0.222963          0.0   1.000000               0.92     0.695533   PHISHING        False              True
+  Legitimate GitHub Notification       0.00    0.002899          0.0   0.100000               0.14     0.068522 LEGITIMATE        False             False
+              FedEx Package Scam       0.33    0.273889          0.0   1.000000               0.98     0.620700   PHISHING        False              True
+           Amazon Order Phishing       0.53    0.461754          0.0   0.302307               1.00     0.614793 SUSPICIOUS        False              True
+Legitimate LinkedIn Notification       0.00    0.008088          0.0   0.100000               0.02     0.021456 LEGITIMATE        False             False

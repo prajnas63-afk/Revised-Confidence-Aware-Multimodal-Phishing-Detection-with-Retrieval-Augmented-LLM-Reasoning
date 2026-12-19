@@ -1,0 +1,11 @@
+Shared threshold 0.19
+with_retrieval 0.9921671018276762 0.996622192197264 [[60, 2], [1, 190]]
+without_retrieval 0.9840425531914894 0.9934977199797331 [[62, 0], [6, 185]]
+                        mean  <lambda_0>
+model                                   
+GradientBoosting    0.978703    0.003028
+LogisticRegression  0.963706    0.006988
+MLP                 0.967815    0.014028
+RandomForest        0.974355    0.006294
+SVM                 0.973251    0.011491
+{'RandomForest': 0.9964242239805234, 'GradientBoosting': 0.994826536822885, 'SVM': 0.9965763846622033, 'MLP': 0.995739500912964, 'LogisticRegression': 0.991555082166768}

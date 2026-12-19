@@ -1,0 +1,145 @@
+{
+  "dataset": {
+    "n": 1369,
+    "class_counts": [
+      309,
+      1060
+    ],
+    "source_label_counts": {
+      "0": {
+        "openphish": 0,
+        "phishpedia_synthetic": 1,
+        "phishtank_fallback": 0,
+        "spamassassin": 300,
+        "synthetic": 8,
+        "uci": 0
+      },
+      "1": {
+        "openphish": 250,
+        "phishpedia_synthetic": 1,
+        "phishtank_fallback": 500,
+        "spamassassin": 300,
+        "synthetic": 8,
+        "uci": 1
+      }
+    },
+    "group_count": 810,
+    "image_path_nonmissing": 2
+  },
+  "random": {
+    "train": 1095,
+    "test": 274,
+    "test_labels": [
+      62,
+      212
+    ],
+    "overlap_groups": 39,
+    "metrics": {
+      "RandomForest": {
+        "accuracy": 0.9744525547445255,
+        "precision": 0.9812206572769953,
+        "recall": 0.9858490566037735,
+        "f1": 0.9835294117647059,
+        "auc": 0.9965003043213634,
+        "confusion_matrix": [
+          [
+            58,
+            4
+          ],
+          [
+            3,
+            209
+          ]
+        ]
+      },
+      "LogisticRegression": {
+        "accuracy": 0.9598540145985401,
+        "precision": 0.9950738916256158,
+        "recall": 0.9528301886792453,
+        "f1": 0.9734939759036144,
+        "auc": 0.991555082166768,
+        "confusion_matrix": [
+          [
+            61,
+            1
+          ],
+          [
+            10,
+            202
+          ]
+        ]
+      }
+    }
+  },
+  "group_aware": {
+    "train": 1116,
+    "test": 253,
+    "test_labels": [
+      62,
+      191
+    ],
+    "overlap_groups": 0,
+    "metrics": {
+      "RandomForest": {
+        "accuracy": 0.9446640316205533,
+        "precision": 0.9732620320855615,
+        "recall": 0.9528795811518325,
+        "f1": 0.9629629629629629,
+        "auc": 0.9910488093227495,
+        "confusion_matrix": [
+          [
+            57,
+            5
+          ],
+          [
+            9,
+            182
+          ]
+        ]
+      },
+      "LogisticRegression": {
+        "accuracy": 0.9169960474308301,
+        "precision": 0.9941860465116279,
+        "recall": 0.8952879581151832,
+        "f1": 0.9421487603305785,
+        "auc": 0.9722175308224962,
+        "confusion_matrix": [
+          [
+            61,
+            1
+          ],
+          [
+            20,
+            171
+          ]
+        ]
+      }
+    }
+  },
+  "group_cv": {
+    "RandomForest": {
+      "evaluated_folds": 5,
+      "f1_mean": 0.9781157184410914,
+      "f1_std": 0.010486585112978624,
+      "fold_f1": [
+        0.9629629629629629,
+        0.9790575916230366,
+        0.9932885906040269,
+        0.9842931937172775,
+        0.9709762532981531
+      ]
+    },
+    "LogisticRegression": {
+      "evaluated_folds": 5,
+      "f1_mean": 0.9603292495930369,
+      "f1_std": 0.018781585422769257,
+      "fold_f1": [
+        0.9421487603305785,
+        0.9456521739130435,
+        0.9949579831932773,
+        0.9565217391304348,
+        0.9623655913978495
+      ]
+    }
+  }
+}

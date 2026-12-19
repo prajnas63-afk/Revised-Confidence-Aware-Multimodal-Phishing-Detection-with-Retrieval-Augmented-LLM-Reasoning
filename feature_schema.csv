@@ -1,0 +1,43 @@
+column_zero_based,modality,implemented_feature
+0,URL,URL length/512
+1,URL,Dot count/20
+2,URL,Hyphen count/10
+3,URL,At-sign flag
+4,URL,Digit count/50
+5,URL,IP hostname flag
+6,URL,Suspicious TLD flag
+7,URL,HTTPS flag
+8,URL,Subdomain count/5
+9,URL,Path depth/10
+10,URL,Phishing keyword matches/5
+11,URL,Hostname entropy/6
+12,URL,Trusted domain flag
+13,URL,Brand in subdomain flag
+14,URL,URL shortener flag
+15,URL,Login/signin flag
+16,URL,Verify/secure flag
+17,Text,Urgency keyword matches/5
+18,Text,Credential request flag
+19,Text,Brand matches/3
+20,Text,Generic salutation flag
+21,Text,Suspicious phrase matches/5
+22,Text,Uppercase letter ratio
+23,Text,Exclamation count/10
+24,Text,Has HTTP(S) links
+25,Text,Link count/10
+26,Text,Digit count/100
+27,Text,IP in text flag
+28,Text,Grammar-pattern score
+29,Text,Word count/500
+30,Text,Average sentence length/30
+31,Text,Text length >500 characters flag
+32,Image,Aspect ratio/3
+33,Image,Brightness
+34,Image,Contrast
+35,Image,Red-channel ratio
+36,Image,Form structure score
+37,Image,Logo-region contrast
+38,Image,Suspicious layout score
+39,Image,Pillow edge density (scaled)
+40,Image,Dark-theme flag
+41,Image,Warning-color flag

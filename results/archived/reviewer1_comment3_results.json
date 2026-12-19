@@ -1,0 +1,234 @@
+{
+  "warning": "New calibration-only threshold optimization experiment on Random Forest probabilities; NOT the original manuscript RL/agent implementation.",
+  "dataset_n": 1369,
+  "groups": 810,
+  "split": {
+    "train": 863,
+    "calibration": 253,
+    "test": 253,
+    "class_train": [
+      185,
+      678
+    ],
+    "class_calibration": [
+      62,
+      191
+    ],
+    "class_test": [
+      62,
+      191
+    ],
+    "overlap_train_cal": 0,
+    "overlap_train_test": 0,
+    "overlap_cal_test": 0
+  },
+  "thresholds": {
+    "baseline": 0.5,
+    "qlearning_argmax": 0.275,
+    "calibration_grid_best_not_used": 0.35,
+    "qlearning_episodes": 500,
+    "alpha": 0.15,
+    "gamma": 0,
+    "candidate_count": 21
+  },
+  "calibration": {
+    "fixed": {
+      "accuracy": 0.9604743083003953,
+      "precision": 0.9788359788359788,
+      "recall": 0.9685863874345549,
+      "f1": 0.9736842105263158,
+      "auc": 0.99155548049316,
+      "confusion_matrix": [
+        [
+          58,
+          4
+        ],
+        [
+          6,
+          185
+        ]
+      ]
+    },
+    "optimized": {
+      "accuracy": 0.9644268774703557,
+      "precision": 0.9595959595959596,
+      "recall": 0.9947643979057592,
+      "f1": 0.9768637532133676,
+      "auc": 0.99155548049316,
+      "confusion_matrix": [
+        [
+          54,
+          8
+        ],
+        [
+          1,
+          190
+        ]
+      ]
+    }
+  },
+  "test": {
+    "fixed": {
+      "accuracy": 0.9604743083003953,
+      "precision": 1.0,
+      "recall": 0.9476439790575916,
+      "f1": 0.9731182795698925,
+      "auc": 0.9962844114169904,
+      "confusion_matrix": [
+        [
+          62,
+          0
+        ],
+        [
+          10,
+          181
+        ]
+      ]
+    },
+    "optimized": {
+      "accuracy": 0.9802371541501976,
+      "precision": 0.979381443298969,
+      "recall": 0.9947643979057592,
+      "f1": 0.987012987012987,
+      "auc": 0.9962844114169904,
+      "confusion_matrix": [
+        [
+          58,
+          4
+        ],
+        [
+          1,
+          190
+        ]
+      ]
+    }
+  },
+  "threshold_grid": [
+    {
+      "threshold": 0.25,
+      "cal_f1": 0.9743589743589743,
+      "q": 0.7088553858593749,
+      "visits": 8
+    },
+    {
+      "threshold": 0.275,
+      "cal_f1": 0.9768637532133676,
+      "q": 0.9768637532133673,
+      "visits": 322
+    },
+    {
+      "threshold": 0.3,
+      "cal_f1": 0.9767441860465116,
+      "q": 0.8378103767507157,
+      "visits": 12
+    },
+    {
+      "threshold": 0.325,
+      "cal_f1": 0.9792746113989638,
+      "q": 0.7524580163340654,
+      "visits": 9
+    },
+    {
+      "threshold": 0.35,
+      "cal_f1": 0.9818181818181818,
+      "q": 0.7142820299616478,
+      "visits": 8
+    },
+    {
+      "threshold": 0.375,
+      "cal_f1": 0.9818181818181818,
+      "q": 0.788523312101836,
+      "visits": 10
+    },
+    {
+      "threshold": 0.4,
+      "cal_f1": 0.9790575916230366,
+      "q": 0.6651941596408705,
+      "visits": 7
+    },
+    {
+      "threshold": 0.425,
+      "cal_f1": 0.9790575916230366,
+      "q": 0.6098064951734293,
+      "visits": 6
+    },
+    {
+      "threshold": 0.45,
+      "cal_f1": 0.9763779527559056,
+      "q": 0.5431538681102362,
+      "visits": 5
+    },
+    {
+      "threshold": 0.475,
+      "cal_f1": 0.9763779527559056,
+      "q": 0.9239987809772522,
+      "visits": 18
+    },
+    {
+      "threshold": 0.5,
+      "cal_f1": 0.9736842105263158,
+      "q": 0.7819907115629806,
+      "visits": 10
+    },
+    {
+      "threshold": 0.525,
+      "cal_f1": 0.9736842105263158,
+      "q": 0.6615433614103619,
+      "visits": 7
+    },
+    {
+      "threshold": 0.55,
+      "cal_f1": 0.9709762532981531,
+      "q": 0.8084899375256516,
+      "visits": 11
+    },
+    {
+      "threshold": 0.575,
+      "cal_f1": 0.9655172413793104,
+      "q": 0.7754316096020609,
+      "visits": 10
+    },
+    {
+      "threshold": 0.6,
+      "cal_f1": 0.96,
+      "q": 0.597936465,
+      "visits": 6
+    },
+    {
+      "threshold": 0.625,
+      "cal_f1": 0.96,
+      "q": 0.6984090959624999,
+      "visits": 8
+    },
+    {
+      "threshold": 0.65,
+      "cal_f1": 0.96,
+      "q": 0.8613411172503509,
+      "visits": 14
+    },
+    {
+      "threshold": 0.675,
+      "cal_f1": 0.96,
+      "q": 0.6522459952499999,
+      "visits": 7
+    },
+    {
+      "threshold": 0.7,
+      "cal_f1": 0.96,
+      "q": 0.458874,
+      "visits": 4
+    },
+    {
+      "threshold": 0.725,
+      "cal_f1": 0.9516129032258065,
+      "q": 0.731203228536952,
+      "visits": 9
+    },
+    {
+      "threshold": 0.75,
+      "cal_f1": 0.943089430894309,
+      "q": 0.7246539368386051,
+      "visits": 9
+    }
+  ]
+}

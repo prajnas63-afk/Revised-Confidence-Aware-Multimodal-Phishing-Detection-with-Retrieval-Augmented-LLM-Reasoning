@@ -1,0 +1,106 @@
+{
+  "warning": "New calibration-only threshold optimization experiment on Random Forest probabilities; NOT the original manuscript RL/agent implementation.",
+  "dataset_n": 1369,
+  "groups": 810,
+  "split": {
+    "train": 863,
+    "calibration": 253,
+    "test": 253,
+    "class_train": [
+      185,
+      678
+    ],
+    "class_calibration": [
+      62,
+      191
+    ],
+    "class_test": [
+      62,
+      191
+    ],
+    "overlap_train_cal": 0,
+    "overlap_train_test": 0,
+    "overlap_cal_test": 0
+  },
+  "thresholds": {
+    "baseline": 0.5,
+    "qlearning_argmax": 0.275,
+    "calibration_grid_best_not_used": 0.35,
+    "qlearning_episodes": 500,
+    "alpha": 0.15,
+    "gamma": 0,
+    "candidate_count": 21
+  },
+  "calibration": {
+    "fixed": {
+      "accuracy": 0.9604743083003953,
+      "precision": 0.9788359788359788,
+      "recall": 0.9685863874345549,
+      "f1": 0.9736842105263158,
+      "auc": 0.99155548049316,
+      "confusion_matrix": [
+        [
+          58,
+          4
+        ],
+        [
+          6,
+          185
+        ]
+      ]
+    },
+    "optimized": {
+      "accuracy": 0.9644268774703557,
+      "precision": 0.9595959595959596,
+      "recall": 0.9947643979057592,
+      "f1": 0.9768637532133676,
+      "auc": 0.99155548049316,
+      "confusion_matrix": [
+        [
+          54,
+          8
+        ],
+        [
+          1,
+          190
+        ]
+      ]
+    }
+  },
+  "test": {
+    "fixed": {
+      "accuracy": 0.9604743083003953,
+      "precision": 1.0,
+      "recall": 0.9476439790575916,
+      "f1": 0.9731182795698925,
+      "auc": 0.9962844114169904,
+      "confusion_matrix": [
+        [
+          62,
+          0
+        ],
+        [
+          10,
+          181
+        ]
+      ]
+    },
+    "optimized": {
+      "accuracy": 0.9802371541501976,
+      "precision": 0.979381443298969,
+      "recall": 0.9947643979057592,
+      "f1": 0.987012987012987,
+      "auc": 0.9962844114169904,
+      "confusion_matrix": [
+        [
+          58,
+          4
+        ],
+        [
+          1,
+          190
+        ]
+      ]
+    }
+  }
+}

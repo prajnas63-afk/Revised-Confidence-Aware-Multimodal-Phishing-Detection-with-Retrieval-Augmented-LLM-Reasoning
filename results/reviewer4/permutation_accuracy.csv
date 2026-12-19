@@ -1,0 +1,43 @@
+column,feature,modality,importance,sd
+30,Avg sentence length,Text,0.05620437956204381,0.012016115060696591
+23,Exclamation mark count (normalized),Text,0.03540145985401464,0.007664233576642308
+29,Word count (normalized),Text,0.018613138686131413,0.007559239115769356
+22,Uppercase ratio,Text,0.010218978102189791,0.0053638461520799634
+25,Link count,Text,0.007299270072992692,0.0
+19,Brand match score,Text,0.005109489051094906,0.0033449457627414874
+12,Trusted domain,URL,0.0036496350364964014,0.0
+24,Has links,Text,0.0029197080291971213,0.0014598540145985604
+11,URL entropy,URL,-0.0014598540145985162,0.0017879487173599548
+10,Phishing keywords,URL,-0.0007299270072992581,0.0014598540145985162
+15,Login/signin in URL,URL,-0.0007299270072992581,0.0014598540145985162
+17,Urgency keyword score,Text,0.00036496350364964016,0.0010948905109489206
+18,Credential request,Text,2.2204460492503132e-17,0.0023082318687360406
+8,Subdomain count,URL,0.0,0.0
+9,Path depth,URL,0.0,0.0
+4,Digit ratio,URL,0.0,0.0
+3,Has @ symbol,URL,0.0,0.0
+2,Number of hyphens,URL,0.0,0.0
+1,Number of dots,URL,0.0,0.0
+0,URL length,URL,0.0,0.0
+7,Has HTTPS,URL,0.0,0.0
+6,Suspicious TLD,URL,0.0,0.0
+5,Has IP address,URL,0.0,0.0
+14,URL shortener,URL,0.0,0.0
+16,Verify/secure in URL,URL,0.0,0.0
+13,Brand in subdomain,URL,0.0,0.0
+20,Generic salutation,Text,0.0,0.0
+21,Suspicious phrases,Text,0.0,0.0
+27,IP in text,Text,0.0,0.0
+26,Digit density,Text,0.0,0.0
+28,Grammar errors,Text,0.0,0.0
+31,Long text flag,Text,0.0,0.0
+32,Aspect ratio,Image,0.0,0.0
+33,Brightness,Image,0.0,0.0
+34,Contrast,Image,0.0,0.0
+35,Red color ratio,Image,0.0,0.0
+36,Form structure score,Image,0.0,0.0
+37,Logo region contrast,Image,0.0,0.0
+38,Suspicious layout,Image,0.0,0.0
+39,Edge density,Image,0.0,0.0
+40,Dark theme,Image,0.0,0.0
+41,Warning colors,Image,0.0,0.0
